@@ -14,7 +14,7 @@ Requires Node.js 22+ and Python 3. Clone the repository, run `node --test engine
 
 ## Structured training handoff
 
-After reviewing your answers, select **Export training handoff (JSON)** to download the fictional evidence, your chosen classification, the reference classification, review flags and scoring counts. Missing answers remain null. Editing or resetting clears the export. The file is a synthetic classroom artifact only, not incident evidence or readiness certification. Two new export tests cover partial and perfect answers; CI and browser validation for this revision are pending.
+After reviewing your answers, select **Export training handoff (JSON)** to download the fictional evidence, your chosen classification, the reference classification, review flags and scoring counts. Missing answers remain null. Editing or resetting clears the export. The file is a synthetic classroom artifact only, not incident evidence or readiness certification. Two export tests and a DOM interaction harness are passing in the current 11-test CI; real browser validation is pending.
 
 ## Implementation milestones
 - [x] Create a reproducible synthetic incident scenario.
@@ -24,6 +24,10 @@ After reviewing your answers, select **Export training handoff (JSON)** to downl
 - [ ] Add accessible demo, documentation and license.
 - [ ] Document AI tools and other third-party resources in the submission.
 
-Status: prior eight-test baseline plus two new export tests and CI configuration. The eight-test suite passed at revision `3941a01` ([CI logs](https://github.com/Royalpuskar/incident-handoff-lab/actions/runs/45004942432/job/137154311378)), including exhaustive coverage of the 1,024 synthetic answer combinations. Browser validation, deployment and verified contest submission remain pending. AI-assisted development will be disclosed.
+Status: the current candidate passed all 11 automated tests at revision `7d52889` ([CI logs](https://github.com/Royalpuskar/incident-handoff-lab/actions/runs/45023082416)), including export and invalidation checks. Browser validation, deployment and verified contest submission remain pending. AI-assisted development will be disclosed.
 
 Copyright 2026 Royalpuskar.
+
+## GenHacks Devpost submission
+
+See [draft project description and honest demo checklist](DEVPOST_SUBMISSION.md). No official submission has been verified.
